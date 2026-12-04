@@ -62,7 +62,7 @@ cmake -S . -B build -G Ninja && cmake --build build
 Não precisa de terminal. **Monte os horns com a colher nivelada quando os servos estão em 1500 µs** — essa é a
 "posição inicial" (os servos vão para ela sozinhos ao receberem energia).
 
-1. Ligue com o talher na **posição inicial**: cabo nivelado e apoiado, concha para cima.
+1. Ligue com o talher na **posição inicial**: cabo nivelado e apoiado, colher para cima.
 2. O OLED mostra **"POSICAO INICIAL / NAO MEXA"** (LED piscando 2,5 Hz): não encoste por ~5 s.
    Mede o bias do giroscópio e o nível de referência do cabo.
 3. O OLED mostra **"LEVANTE A PONTA"**: segurando pelo cabo, levante a ponta da colher 30–45° e segure

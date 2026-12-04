@@ -132,7 +132,7 @@ static void cal_eixos(void) {
     calib_t c; calib_get(&c);
     printf("\n== Calibração dos eixos do IMU (montagem do MPU6050 no cabo) ==\n");
     if (!(c.flags & CAL_GYRO)) printf("   Dica: rode 'cal giro' antes (o bias entra nesta conta).\n");
-    printf("1) Apoie o cabo NIVELADO numa mesa, com a concha para cima.\n");
+    printf("1) Apoie o cabo NIVELADO numa mesa, com a colher para cima.\n");
     if (!wait_enter()) return;
     imu_accum_t a;
     if (!accum(2000, &a)) return;
@@ -172,8 +172,8 @@ static bool cal_um_servo(calib_t *c, bool is_pitch) {
     servo_cal_t *s = is_pitch ? &c->pitch : &c->roll;
     const char *nome = is_pitch ? "PITCH (GP17)" : "ROLL (GP16)";
     printf("\n-- Servo %s --\n", nome);
-    if (is_pitch) printf("   Meça a inclinação da CONCHA para frente/trás: POSITIVO = ponta da colher para CIMA.\n");
-    else          printf("   Meça a inclinação LATERAL da concha: POSITIVO = tomba para a DIREITA\n"
+    if (is_pitch) printf("   Meça a inclinação da COLHER para frente/trás: POSITIVO = ponta da colher para CIMA.\n");
+    else          printf("   Meça a inclinação LATERAL da colher: POSITIVO = tomba para a DIREITA\n"
                          "   (olhando do cabo para a ponta).\n");
     printf("   Este passo move o servo no GP%d. Confira se é o servo do %s.\n", is_pitch ? PIN_SERVO_PITCH : PIN_SERVO_ROLL, is_pitch ? "pitch" : "roll");
     float us0 = s->us_level, a1, a2;
@@ -220,7 +220,7 @@ static bool cal_um_servo(calib_t *c, bool is_pitch) {
 static void cal_servos(void) {
     printf("\n== Calibração dos servos ==\n"
            "Você precisa de um inclinômetro: o app de nível/inclinômetro do celular serve.\n"
-           "Apoie o CABO nivelado na mesa e o celular (ou o inclinômetro) sobre a CONCHA.\n"
+           "Apoie o CABO nivelado na mesa e o celular (ou o inclinômetro) sobre a COLHER.\n"
            "A compensação fica desligada durante o processo. Em qualquer pergunta: q + Enter cancela.\n"
            "ATENÇÃO: mecanismo livre e longe do rosto.\n");
     if (!wait_enter()) return;

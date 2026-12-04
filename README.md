@@ -1,6 +1,6 @@
 # Talher estabilizador
 
-Talher de baixo custo que mantém a concha nivelada para pessoas com mobilidade reduzida no punho (por exemplo, depois
+Talher de baixo custo que mantém a colher nivelada para pessoas com mobilidade reduzida no punho (por exemplo, depois
 de um AVC, com artrite, paralisia cerebral ou lesão medular). Um IMU no cabo mede a inclinação e dois servos giram a
 colher no sentido contrário, corrigindo as duas rotações que derrubam a comida: **roll** (pronação e supinação do
 antebraço) e **pitch** (flexão e extensão do punho).
@@ -64,7 +64,7 @@ Veja `firmware/README.md`. Resumo: instale a extensão **Raspberry Pi Pico** do 
 
 ### Primeira vez: calibração automática
 1. Monte os horns dos servos com a colher nivelada quando os servos estão em 1500 µs (posição inicial).
-2. Ligue o talher apoiado, com o cabo nivelado e a concha para cima. O OLED mostra **POSICAO INICIAL / NAO MEXA**:
+2. Ligue o talher apoiado, com o cabo nivelado e a colher para cima. O OLED mostra **POSICAO INICIAL / NAO MEXA**:
    não encoste por cerca de 5 s.
 3. O OLED mostra **LEVANTE A PONTA**: segurando pelo cabo, levante a ponta 30 a 45° e segure parado.
 4. O OLED mostra **CALIBRADO / SALVO NA FLASH** e a estabilização liga. Nas próximas vezes a calibração carrega da flash.
@@ -82,5 +82,5 @@ Veja `firmware/README.md`. Resumo: instale a extensão **Raspberry Pi Pico** do 
   **não foram soldados** neste protótipo.
 - O conector do MPU6050 na PCB usa um footprint de 4 pinos reaproveitado (aparece como "ULTRASONIC1" no esquema).
 - A IA foi treinada só com dados sintéticos; ainda não foi validada com dados gravados na colher.
-- O talher corrige a inclinação da concha (roll e pitch). Rotação na horizontal (yaw) e o deslocamento do braço não são
+- O talher corrige a inclinação da colher (roll e pitch). Rotação na horizontal (yaw) e o deslocamento do braço não são
   corrigidos.

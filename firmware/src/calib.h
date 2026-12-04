@@ -6,8 +6,8 @@
 #include <stdint.h>
 
 typedef struct {
-    float us_level;     // µs que deixa a concha nivelada com o cabo nivelado
-    float deg_per_us;   // inclinação da concha por µs (o sinal é o sentido do servo)
+    float us_level;     // µs que deixa a colher nivelada com o cabo nivelado
+    float deg_per_us;   // inclinação da colher por µs (o sinal é o sentido do servo)
     float us_min, us_max;
 } servo_cal_t;
 
